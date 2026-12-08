@@ -50,15 +50,15 @@ buffer_pct = 1.10
 gx358 = 198200
 gx358_2026_tax = tax(price=gx358, tax=sales_tax)
 gx358_2026_buffer = buffer(price=gx358, percentage=buffer_pct)
-gx358_2026_subtotal = gx358 + gx358_2026_tax + gx358_2026_tax
-gx358_2026_total = gx358 + gx358_2026_tax
+gx358_2026_subtotal = gx358 + gx358_2026_tax + gx358_2026_buffer
+gx358_2026_total = gx358 + gx358_2026_buffer
 
 # Allen GX-III/53
 gx353 = 173425
 gx353_2026_tax = tax(price=gx353, tax=sales_tax)
 gx353_2026_buffer = buffer(price=gx353, percentage=buffer_pct)
-gx353_2026_subtotal = gx353 + gx353_2026_tax + gx353_2026_tax
-gx353_2026_total = gx353 + gx353_2026_tax
+gx353_2026_subtotal = gx353 + gx353_2026_tax + gx353_2026_buffer
+gx353_2026_total = gx353 + gx353_2026_buffer
 
 # Rodgers Imagine 359  (L=lighted drawknobs, D=moving drawknobs)
 imagine359L = 125465
