@@ -41,7 +41,7 @@ jobs:
         GITHUB_TOKEN: ${{ secrets.CROSS_REPO_TOKEN }}
         TARGET_REPO: musicministry/song-urls
         OWNER: musicministry
-      run: python scripts/post.py 2026
+      run: python scripts/post.py 2027
 
     - name: Commit file
       run: |
