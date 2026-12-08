@@ -1,0 +1,84 @@
+---
+title: Second Sunday in Advent
+last-updated: 2026-12-01
+description: Sunday, December 6, 2026
+categories:
+  - Advent 2026
+image: /images/dates/dec/06.png
+format:
+  html: default
+---
+
+::: {.content-visible when-format="html"}
+
+### Hymns
+
+All hymns are taken from the blue Gather hymnal unless otherwise noted. Note that the lyrics may not match our hymnal. Please practice the lyrics in the Gather hymnal, regardless of the video.
+
+<table class="hover normal" style="width: 100%;">
+<tbody>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Processional:</strong></td><td style="width: 75%;">418 - On Jordan's Bank<br><br> {{< video https://www.youtube.com/watch?v=YvvEQkspJxY >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Responsorial Psalm:</strong></td><td style="width: 75%;"><em>Respond & Acclaim</em> p. 6 <br><br> {{< video https://www.youtube.com/watch?v=WNNuagmWJBQ >}} <br> Other video recordings from *Respond & Acclaim* for rehearsal purposes can usually be found on several private YouTube channels such as <a href='https://www.youtube.com/@ChrisBrunelle/videos'>Chris Brunelle</a>, <a href='https://www.youtube.com/@LiturgicalMusic'>Liturgical Music</a>, or <a href='https://www.youtube.com/@MusicMinistry101/videos'>Music Ministry 101</a>. <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Gospel Acclamation:</strong></td><td style="width: 75%;"><em>Respond & Acclaim</em> p. 7 <br><br> {{< video https://www.youtube.com/watch?v=itnCqqqSONc >}} <br> Other video recordings from *Respond & Acclaim* for rehearsal purposes can usually be found on several private YouTube channels such as <a href='https://www.youtube.com/@ChrisBrunelle/videos'>Chris Brunelle</a>, <a href='https://www.youtube.com/@LiturgicalMusic'>Liturgical Music</a>, or <a href='https://www.youtube.com/@MusicMinistry101/videos'>Music Ministry 101</a>. <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Offertory:</strong></td><td style="width: 75%;">413 - Comfort, Comfort, O My People<br><br> {{< video https://www.youtube.com/watch?v=GGURM_EVT8M >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Communion:</strong></td><td style="width: 75%;">396 - Comfort, My People<br><br> {{< video https://www.youtube.com/watch?v=kABseMpDs1c >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Recessional:</strong></td><td style="width: 75%;">863 - O Holy City, Seen of John<br><br> {{< video https://www.youtube.com/watch?v=z6qIvVjgY3s >}}</td></tr>
+</tbody>
+</table>
+
+
+### Mass Parts
+
+The Mass parts for Advent will be taken from *Missa Emmanuel*:
+
+<table class="hover normal" style="width: 100%;">
+<tbody>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Gloria:</strong></td><td style="width: 75%;"><em>*Gloria omitted during Advent*</em> <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Holy:</strong></td><td style="width: 75%;">{{< video https://www.youtube.com/watch?v=WfWjmrnMEeU >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Memorial Acclamation B:</strong></td><td style="width: 75%;">{{< video https://www.youtube.com/watch?v=Q-RQUqJKb4U >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Amen:</strong></td><td style="width: 75%;">{{< video https://youtu.be/oiqqBD4bqKo >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Lamb of God:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iZw5bAd2YYA >}}</td></tr>
+</tbody>
+</table>
+
+
+:::
+
+::: {.content-visible when-format="pdf"}
+
+[All song numbers are from the blue *Gather* hymnal unless otherwise noted.]{.red}
+
+```{=latex}
+\vspace{2em}
+```
+
++-----------------------------+------------------------------------------------------------------------------------+
+| **Processional:**           | 418 - [On Jordan's Bank](https://www.youtube.com/watch?v=YvvEQkspJxY)              |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Gloria:**                 | *Gloria omitted during Advent*                                                     |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Responsorial Psalm:**     | [R&A p. 6](https://www.youtube.com/watch?v=WNNuagmWJBQ)                            |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Gospel Acclamation:**     | [R&A p. 7](https://www.youtube.com/watch?v=itnCqqqSONc)<br><br>                    |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Offertory:**              | 413 - [Comfort, Comfort, O My People](https://www.youtube.com/watch?v=GGURM_EVT8M) |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Holy:**                   | [Missa Emmanuel](https://www.youtube.com/watch?v=WfWjmrnMEeU)                      |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Memorial Acclamation B:** | [Missa Emmanuel](https://www.youtube.com/watch?v=Q-RQUqJKb4U)                      |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Amen:**                   | [Missa Emmanuel](https://youtu.be/oiqqBD4bqKo)                                     |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Lamb of God:**            | [Missa Emmanuel](https://youtu.be/iZw5bAd2YYA)                                     |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Communion:**              | 396 - [Comfort, My People](https://www.youtube.com/watch?v=kABseMpDs1c)            |
++-----------------------------+------------------------------------------------------------------------------------+
+| **Recessional:**            | 863 - [O Holy City, Seen of John](https://www.youtube.com/watch?v=z6qIvVjgY3s)     |
++-----------------------------+------------------------------------------------------------------------------------+
+: {.hover .normal tbl-colwidths="[35, 65]"}
+
+\needspace{3\baselineskip}
+
+
+:::
+

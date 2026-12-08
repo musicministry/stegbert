@@ -1,0 +1,84 @@
+---
+title: First Sunday in Advent
+last-updated: 2026-11-24
+description: Sunday, November 29, 2026
+categories:
+  - Advent 2026
+image: /images/dates/nov/29.png
+format:
+  html: default
+---
+
+::: {.content-visible when-format="html"}
+
+### Hymns
+
+All hymns are taken from the blue Gather hymnal unless otherwise noted. Note that the lyrics may not match our hymnal. Please practice the lyrics in the Gather hymnal, regardless of the video.
+
+<table class="hover normal" style="width: 100%;">
+<tbody>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Processional:</strong></td><td style="width: 75%;">562 - Come Now, Almighty King<br><br> {{< video https://www.youtube.com/watch?v=mgzRB4gEPf4 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Responsorial Psalm:</strong></td><td style="width: 75%;"><em>Respond & Acclaim</em> p. 4 <br><br> {{< video https://www.youtube.com/watch?v=ycibmDJteeU >}} <br> Other video recordings from *Respond & Acclaim* for rehearsal purposes can usually be found on several private YouTube channels such as <a href='https://www.youtube.com/@ChrisBrunelle/videos'>Chris Brunelle</a>, <a href='https://www.youtube.com/@LiturgicalMusic'>Liturgical Music</a>, or <a href='https://www.youtube.com/@MusicMinistry101/videos'>Music Ministry 101</a>. <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Gospel Acclamation:</strong></td><td style="width: 75%;"><em>Respond & Acclaim</em> p. 5 <br><br> {{< video https://www.youtube.com/watch?v=cJiIfxLffZM >}} <br> Other video recordings from *Respond & Acclaim* for rehearsal purposes can usually be found on several private YouTube channels such as <a href='https://www.youtube.com/@ChrisBrunelle/videos'>Chris Brunelle</a>, <a href='https://www.youtube.com/@LiturgicalMusic'>Liturgical Music</a>, or <a href='https://www.youtube.com/@MusicMinistry101/videos'>Music Ministry 101</a>. <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Offertory:</strong></td><td style="width: 75%;">404 - When the King Shall Come Again<br><br> {{< video https://www.youtube.com/watch?v=0YO0bCK_y_E >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Communion:</strong></td><td style="width: 75%;">728 - Eye Has Not Seen<br><br> {{< video https://www.youtube.com/watch?v=wq6wAdmUuyU >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Recessional:</strong></td><td style="width: 75%;">423 - Awake! Awake, and Greet the New Morn<br><br> {{< video https://www.youtube.com/watch?v=Op9Yyh_M4dk >}}</td></tr>
+</tbody>
+</table>
+
+
+### Mass Parts
+
+The Mass parts for Advent will be taken from *Missa Emmanuel*:
+
+<table class="hover normal" style="width: 100%;">
+<tbody>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Gloria:</strong></td><td style="width: 75%;"><em>*Gloria omitted during Advent*</em> <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Holy:</strong></td><td style="width: 75%;">{{< video https://www.youtube.com/watch?v=WfWjmrnMEeU >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Memorial Acclamation B:</strong></td><td style="width: 75%;">{{< video https://www.youtube.com/watch?v=Q-RQUqJKb4U >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Amen:</strong></td><td style="width: 75%;">{{< video https://youtu.be/oiqqBD4bqKo >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Lamb of God:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iZw5bAd2YYA >}}</td></tr>
+</tbody>
+</table>
+
+
+:::
+
+::: {.content-visible when-format="pdf"}
+
+[All song numbers are from the blue *Gather* hymnal unless otherwise noted.]{.red}
+
+```{=latex}
+\vspace{2em}
+```
+
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Processional:**           | 562 - [Come Now, Almighty King](https://www.youtube.com/watch?v=mgzRB4gEPf4)              |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Gloria:**                 | *Gloria omitted during Advent*                                                            |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Responsorial Psalm:**     | [R&A p. 4](https://www.youtube.com/watch?v=ycibmDJteeU)                                   |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Gospel Acclamation:**     | [R&A p. 5](https://www.youtube.com/watch?v=cJiIfxLffZM)<br><br>                           |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Offertory:**              | 404 - [When the King Shall Come Again](https://www.youtube.com/watch?v=0YO0bCK_y_E)       |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Holy:**                   | [Missa Emmanuel](https://www.youtube.com/watch?v=WfWjmrnMEeU)                             |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Memorial Acclamation B:** | [Missa Emmanuel](https://www.youtube.com/watch?v=Q-RQUqJKb4U)                             |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Amen:**                   | [Missa Emmanuel](https://youtu.be/oiqqBD4bqKo)                                            |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Lamb of God:**            | [Missa Emmanuel](https://youtu.be/iZw5bAd2YYA)                                            |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Communion:**              | 728 - [Eye Has Not Seen](https://www.youtube.com/watch?v=wq6wAdmUuyU)                     |
++-----------------------------+-------------------------------------------------------------------------------------------+
+| **Recessional:**            | 423 - [Awake! Awake, and Greet the New Morn](https://www.youtube.com/watch?v=Op9Yyh_M4dk) |
++-----------------------------+-------------------------------------------------------------------------------------------+
+: {.hover .normal tbl-colwidths="[35, 65]"}
+
+\needspace{3\baselineskip}
+
+
+:::
+
