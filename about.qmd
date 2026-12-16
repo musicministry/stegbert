@@ -25,15 +25,15 @@ Do you like to sing or play an instrument? Do you appreciate good liturgical mus
 :::
 :::
 
- Opportunities for involvement are listed below. Interested in joining? Scan the QR code to [let us know your interest and contact info](https://docs.google.com/forms/d/11RL3KpFg7wW7Az953hjA0CmNK-pl8dILa3dnuBp3ocg/edit) or speak to Matt, our music coordinator.
+Opportunities for involvement are listed below. Interested in joining? Scan the QR code to [let us know your interest and contact info](https://docs.google.com/forms/d/11RL3KpFg7wW7Az953hjA0CmNK-pl8dILa3dnuBp3ocg/edit) or speak to Matt, our music coordinator.
 
 ### Adult Choir
 
-The adult choir sings primarily at the 11 [am]{.smallcaps} Mass on Sundays. Rehearsals are Wednesdays 7:00-8:00 [pm]{.smallcaps} in the church from Labor Day through Pentecost.
+The adult choir sings primarily at the 11 [am]{.smallcaps} Mass on Sundays. Rehearsals are Tuesdays 6:30-7:30 [pm]{.smallcaps} in the church.
 
 Anyone 18 and older is welcome to join. The ability to read music is helpful but not required. Family of choir members are most welcome to join us in the choir area as well.
 
-As we grow in numbers, we will begin (re-)introducting choir anthems and four-part harmony to further enhance our music and liturgies.
+We hope to grow in numbers so that we can (re-)introduce choir anthems and four-part harmony to further enhance our music and liturgies.
 
 ![](images/choir_roles.jpeg){fig-alt="Cartoon of choir members" fig-align="center" .lightbox}
 
@@ -42,6 +42,10 @@ As we grow in numbers, we will begin (re-)introducting choir anthems and four-pa
 Cantors lead the congregation in song at all liturgies. Any strong and confident singer (or anyone interested in becoming a strong and confident singer, which happens organically with practice) is welcome to become a cantor. Training will be provided. Cantor rehearsals take place on the first Tuesday of the month from 7:00-8:00 [pm]{.smallcaps} year-round in the church
 
 ### Liturgical Ensemble
+
+::: {.callout-important}
+The Liturgical Ensemble has regrettably been suspended until further notice due to lack of committed participants. If you are interested in helping restart this ministry initiative, please contact Matt.
+:::
 
 The liturgical ensemble is composed of adults, high school, and capable middle school instrumentalists. The ensemble enhances the 11:00 [am]{.smallcaps} liturgy on special occasions throughout the year, generally once a month. These include, but are not limited to:
 
@@ -52,7 +56,7 @@ The liturgical ensemble is composed of adults, high school, and capable middle s
 - Pentecost (May or June)
 - Solemnity of Christ the King (November)
 
-String, brass, and woodwind instruments are welcome. Rehearsals are Tuesdays 7:00-8:00 [pm]{.smallcaps} in the church from Labor Day through Pentecost.
+String, brass, and woodwind instruments are welcome. Rehearsals are Tuesdays 7:30-8:30 [pm]{.smallcaps} in the church from Labor Day through Pentecost.
 
 ### Accompanists
 
