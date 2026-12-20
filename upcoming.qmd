@@ -22,18 +22,6 @@ format:
 
 All hymns are taken from the blue *Gather* hymnal unless otherwise noted. “R&A” indicates *Respond and Acclaim*. **Please note that the Mass setting is indicated for every week at the top of each list. Click its name to jump to links for Mass parts.** Click on any title to listen to a recording for rehearsal purposes, but note that the lyrics may not match our hymnal. Please practice the lyrics in the *Gather* hymnal, regardless of the video.
 
-::: {.content-visible when-format="html"}
-::: {.callout-important title="Take heed!"}
-We will sing the Missa Emmanuel during Advent and the Christmas Carol Mass during the Christmas season.
-:::
-:::
-
-::: {.content-visible when-format="pdf"}
-::: {.schedule-callout title="Take heed!"}
-We will sing the Missa Emmanuel during Advent and the Christmas Carol Mass during the Christmas season.
-:::
-:::
-
 :::: {.content-visible when-format="html"}
 ::: {.titlered}
 ### &nbsp;&#x2720; Hymn Schedules
@@ -126,29 +114,29 @@ We will sing the Missa Emmanuel during Advent and the Christmas Carol Mass durin
 
 \needspace{3\baselineskip}
 
-#### [Christmas Eve]{style="float:right"} December 24, 2026
+
+#### [Christmas Vigil]{style="float:right"} December 24, 2026
 
 [**Mass Setting:** [Christmas Carol Mass](#christmas-carol-mass)]{style="float:right"}
 
-+--------+-------------------------+-------------------------------------------------------------------------------------------------+
-| &emsp; | **Processional:**       | 439 - [O Come, All Ye Faithful](https://www.youtube.com/watch?v=epvG0Q2-D6E)                    |
-+--------+-------------------------+-------------------------------------------------------------------------------------------------+
-| &emsp; | **Responsorial Psalm:** | 68 - [Psalm 96: Today Is Born Our Savior (Hughes)](https://www.youtube.com/watch?v=9p8tLG64ci8) |
-+--------+-------------------------+-------------------------------------------------------------------------------------------------+
-| &emsp; | **Gospel Acclamation:** | [R&A p. 19](https://www.youtube.com/watch?v=R25nFKQcXaI)                                        |
-+--------+-------------------------+-------------------------------------------------------------------------------------------------+
-| &emsp; | **Offertory:**          | 446 - [O Little Town of Bethlehem](https://www.youtube.com/watch?v=WqGc2KMkRKo)                 |
-+--------+-------------------------+-------------------------------------------------------------------------------------------------+
-| &emsp; | **Communion:**          | 432 - [Nativity Carol](https://www.youtube.com/watch?v=Jtk_r62xLzU)                             |
-+--------+-------------------------+-------------------------------------------------------------------------------------------------+
-| &emsp; | **Meditation:**         | 441 - [Silent Night](https://www.youtube.com/watch?v=Jd2C3j8pRls)                               |
-+--------+-------------------------+-------------------------------------------------------------------------------------------------+
-| &emsp; | **Recessional:**        | 437 - [Joy to the World](https://www.youtube.com/watch?v=pzfCMZr9pZo)                           |
-+--------+-------------------------+-------------------------------------------------------------------------------------------------+
++--------+-------------------------+---------------------------------------------------------------------------------+
+| &emsp; | **Processional:**       | 439 - [O Come, All Ye Faithful](https://www.youtube.com/watch?v=epvG0Q2-D6E)    |
++--------+-------------------------+---------------------------------------------------------------------------------+
+| &emsp; | **Responsorial Psalm:** | [R&A p. 16](https://www.youtube.com/watch?v=Dv87xShvaME)                        |
++--------+-------------------------+---------------------------------------------------------------------------------+
+| &emsp; | **Gospel Acclamation:** | [R&A p. 17](https://www.youtube.com/watch?v=lYnIkCdUIQ4)                        |
++--------+-------------------------+---------------------------------------------------------------------------------+
+| &emsp; | **Offertory:**          | 446 - [O Little Town of Bethlehem](https://www.youtube.com/watch?v=WqGc2KMkRKo) |
++--------+-------------------------+---------------------------------------------------------------------------------+
+| &emsp; | **Communion:**          | 432 - [Nativity Carol](https://www.youtube.com/watch?v=Jtk_r62xLzU)             |
++--------+-------------------------+---------------------------------------------------------------------------------+
+| &emsp; | **Meditation:**         | 441 - [Silent Night](https://www.youtube.com/watch?v=Jd2C3j8pRls)               |
++--------+-------------------------+---------------------------------------------------------------------------------+
+| &emsp; | **Recessional:**        | 437 - [Joy to the World](https://www.youtube.com/watch?v=pzfCMZr9pZo)           |
++--------+-------------------------+---------------------------------------------------------------------------------+
 : {.hover .normal tbl-colwidths="[2, 25, 73]"}
 
 \needspace{3\baselineskip}
-
 
 #### [Christmas Day]{style="float:right"} December 25, 2026
 
@@ -278,7 +266,7 @@ We will sing the Missa Emmanuel during Advent and the Christmas Carol Mass durin
 
 #### Christmas Carol Mass {#christmas-carol-mass}
 
-- (Handout) - [A Christmas Gloria](https://www.youtube.com/watch?v=ERmvcErugvs)
+- (Handout) - [Christmas Carol Mass: Gloria](https://youtu.be/iYYPSiyZO1I?t=82)
 - (Handout) - [Christmas Carol Mass: Holy](https://youtu.be/iYYPSiyZO1I?t=423)
 - (Handout) - [Christmas Carol Mass: Memorial Acclamation C](https://youtu.be/iYYPSiyZO1I?t=532)
 - (Handout) - [Christmas Carol Mass: Amen](https://youtu.be/iYYPSiyZO1I?t=557)

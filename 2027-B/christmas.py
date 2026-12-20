@@ -33,7 +33,7 @@
 #
 # =============================================================================
 
-christmas_midnight = {
+christmas_vigil = {
     "Mass": "Christmas Carol Mass",
     "parts": [
         "Gloria: Christmas Carol Mass",
@@ -45,8 +45,8 @@ christmas_midnight = {
 
     "Processional": "[required] 439 - O Come, All Ye Faithful",
 
-    "Responsorial Psalm": "[preferred] 68 - Psalm 96: Today Is Born Our Savior (Hughes)",
-    "Gospel Acclamation": "[required] R&A p. 19 - https://www.youtube.com/watch?v=R25nFKQcXaI",
+    "Responsorial Psalm": "[required] R&A p. 16 - https://www.youtube.com/watch?v=Dv87xShvaME",
+    "Gospel Acclamation": "[required] R&A p. 17 - https://www.youtube.com/watch?v=lYnIkCdUIQ4",
 
     "Offertory": "[required] 446 - O Little Town of Bethlehem",
     "Communion": "[required] 432 - Nativity Carol",
