@@ -1,0 +1,84 @@
+---
+title: Holy Family
+last-updated: 2026-12-22
+description: Sunday, December 27, 2026
+categories:
+  - Christmas 2026
+image: /images/dates/dec/27.png
+format:
+  html: default
+---
+
+::: {.content-visible when-format="html"}
+
+### Hymns
+
+All hymns are taken from the blue Gather hymnal unless otherwise noted. Note that the lyrics may not match our hymnal. Please practice the lyrics in the Gather hymnal, regardless of the video.
+
+<table class="hover normal" style="width: 100%;">
+<tbody>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Processional:</strong></td><td style="width: 75%;">438 - Angels, from the Realms of Glory<br><br> {{< video https://www.youtube.com/watch?v=MQHKpSyWN78 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Responsorial Psalm:</strong></td><td style="width: 75%;"><em>Respond & Acclaim</em> p. 24 <br><br> {{< video https://www.youtube.com/watch?v=sulJaBGa8QM >}} <br> Other video recordings from *Respond & Acclaim* for rehearsal purposes can usually be found on several private YouTube channels such as <a href='https://www.youtube.com/@ChrisBrunelle/videos'>Chris Brunelle</a>, <a href='https://www.youtube.com/@LiturgicalMusic'>Liturgical Music</a>, or <a href='https://www.youtube.com/@MusicMinistry101/videos'>Music Ministry 101</a>. <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Gospel Acclamation:</strong></td><td style="width: 75%;"><em>Respond & Acclaim</em> p. 25 <br><br> {{< video https://www.youtube.com/watch?v=IXEjiJ08D7A >}} <br> Other video recordings from *Respond & Acclaim* for rehearsal purposes can usually be found on several private YouTube channels such as <a href='https://www.youtube.com/@ChrisBrunelle/videos'>Chris Brunelle</a>, <a href='https://www.youtube.com/@LiturgicalMusic'>Liturgical Music</a>, or <a href='https://www.youtube.com/@MusicMinistry101/videos'>Music Ministry 101</a>. <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Offertory:</strong></td><td style="width: 75%;">445 - Infant Holy, Infant Lowly<br><br> {{< video https://www.youtube.com/watch?v=IaqoeCl_jR0 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Communion:</strong></td><td style="width: 75%;">455 - Once in Royal David's City<br><br> {{< video https://www.youtube.com/watch?v=TT3cfXd3Shk >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Recessional:</strong></td><td style="width: 75%;">424 - Hark! The Herald Angels Sing<br><br> {{< video https://www.youtube.com/watch?v=crzMO3MI-4s >}}</td></tr>
+</tbody>
+</table>
+
+
+### Mass Parts
+
+The Mass parts for Christmas will be taken from *Christmas Carol Mass*:
+
+<table class="hover normal" style="width: 100%;">
+<tbody>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Gloria:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=82 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Holy:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=423 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Memorial Acclamation C:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=532 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Amen:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=557 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Lamb of God:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=601 >}}</td></tr>
+</tbody>
+</table>
+
+
+:::
+
+::: {.content-visible when-format="pdf"}
+
+[All song numbers are from the blue *Gather* hymnal unless otherwise noted.]{.red}
+
+```{=latex}
+\vspace{2em}
+```
+
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Processional:**           | 438 - [Angels, from the Realms of Glory](https://www.youtube.com/watch?v=MQHKpSyWN78) |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Gloria:**                 | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=82)                             |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Responsorial Psalm:**     | [R&A p. 24](https://www.youtube.com/watch?v=sulJaBGa8QM)                              |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Gospel Acclamation:**     | [R&A p. 25](https://www.youtube.com/watch?v=IXEjiJ08D7A)<br><br>                      |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Offertory:**              | 445 - [Infant Holy, Infant Lowly](https://www.youtube.com/watch?v=IaqoeCl_jR0)        |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Holy:**                   | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=423)                            |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Memorial Acclamation C:** | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=532)                            |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Amen:**                   | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=557)                            |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Lamb of God:**            | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=601)                            |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Communion:**              | 455 - [Once in Royal David's City](https://www.youtube.com/watch?v=TT3cfXd3Shk)       |
++-----------------------------+---------------------------------------------------------------------------------------+
+| **Recessional:**            | 424 - [Hark! The Herald Angels Sing](https://www.youtube.com/watch?v=crzMO3MI-4s)     |
++-----------------------------+---------------------------------------------------------------------------------------+
+: {.hover .normal tbl-colwidths="[35, 65]"}
+
+\needspace{3\baselineskip}
+
+
+:::
+
