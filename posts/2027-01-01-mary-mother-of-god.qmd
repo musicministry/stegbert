@@ -1,0 +1,87 @@
+---
+title: Mary, Mother of God
+last-updated: 2026-12-27
+description: Friday, January 1, 2027
+categories:
+  - Christmas 2027
+image: /images/dates/jan/01.png
+format:
+  html: default
+---
+
+::: {.content-visible when-format="html"}
+
+### Hymns
+
+All hymns are taken from the blue Gather hymnal unless otherwise noted. Note that the lyrics may not match our hymnal. Please practice the lyrics in the Gather hymnal, regardless of the video.
+
+<table class="hover normal" style="width: 100%;">
+<tbody>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Processional:</strong></td><td style="width: 75%;">458 - I Sing a Maid<br><br> {{< video https://www.youtube.com/watch?v=CIyxIu9Wkbk >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Responsorial Psalm:</strong></td><td style="width: 75%;"><em>Respond & Acclaim</em> p. 26 <br><br> {{< video https://www.youtube.com/watch?v=Fe3I2rYENX0 >}} <br> Other video recordings from *Respond & Acclaim* for rehearsal purposes can usually be found on several private YouTube channels such as <a href='https://www.youtube.com/@ChrisBrunelle/videos'>Chris Brunelle</a>, <a href='https://www.youtube.com/@LiturgicalMusic'>Liturgical Music</a>, or <a href='https://www.youtube.com/@MusicMinistry101/videos'>Music Ministry 101</a>. <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Gospel Acclamation:</strong></td><td style="width: 75%;"><em>Respond & Acclaim</em> p. 27 <br><br> {{< video https://www.youtube.com/watch?v=F4vkryeZyUE >}} <br> Other video recordings from *Respond & Acclaim* for rehearsal purposes can usually be found on several private YouTube channels such as <a href='https://www.youtube.com/@ChrisBrunelle/videos'>Chris Brunelle</a>, <a href='https://www.youtube.com/@LiturgicalMusic'>Liturgical Music</a>, or <a href='https://www.youtube.com/@MusicMinistry101/videos'>Music Ministry 101</a>. <br><br></td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Offertory:</strong></td><td style="width: 75%;">448 - Away in a Manger<br><br> {{< video https://www.youtube.com/watch?v=0h1-vpX8790 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Communion:</strong></td><td style="width: 75%;">466 - What Child Is This<br><br> {{< video https://www.youtube.com/watch?v=Cckt76a5FOE >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Meditation:</strong></td><td style="width: 75%;">451 - Lo, How a Rose E'er Blooming<br><br> {{< video https://www.youtube.com/watch?v=h_RRlNtAlKg >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Recessional:</strong></td><td style="width: 75%;">829 - Let There Be Peace on Earth<br><br> {{< video https://www.youtube.com/watch?v=rnw-zI0gJI0 >}}</td></tr>
+</tbody>
+</table>
+
+
+### Mass Parts
+
+The Mass parts for Christmas will be taken from *Christmas Carol Mass*:
+
+<table class="hover normal" style="width: 100%;">
+<tbody>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Gloria:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=82 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Holy:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=423 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Memorial Acclamation C:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=532 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Amen:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=557 >}}</td></tr>
+<tr><td style="width: 25%; text-align: right; vertical-align: top; padding-right: 0.5em;"><strong>Lamb of God:</strong></td><td style="width: 75%;">{{< video https://youtu.be/iYYPSiyZO1I?t=601 >}}</td></tr>
+</tbody>
+</table>
+
+
+:::
+
+::: {.content-visible when-format="pdf"}
+
+[All song numbers are from the blue *Gather* hymnal unless otherwise noted.]{.red}
+
+```{=latex}
+\vspace{2em}
+```
+
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Processional:**           | 458 - [I Sing a Maid](https://www.youtube.com/watch?v=CIyxIu9Wkbk)                |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Gloria:**                 | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=82)                         |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Responsorial Psalm:**     | [R&A p. 26](https://www.youtube.com/watch?v=Fe3I2rYENX0)                          |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Gospel Acclamation:**     | [R&A p. 27](https://www.youtube.com/watch?v=F4vkryeZyUE)<br><br>                  |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Offertory:**              | 448 - [Away in a Manger](https://www.youtube.com/watch?v=0h1-vpX8790)             |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Holy:**                   | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=423)                        |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Memorial Acclamation C:** | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=532)                        |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Amen:**                   | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=557)                        |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Lamb of God:**            | [Christmas Carol Mass](https://youtu.be/iYYPSiyZO1I?t=601)                        |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Communion:**              | 466 - [What Child Is This](https://www.youtube.com/watch?v=Cckt76a5FOE)           |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Meditation:**             | 451 - [Lo, How a Rose E'er Blooming](https://www.youtube.com/watch?v=h_RRlNtAlKg) |
++-----------------------------+-----------------------------------------------------------------------------------+
+| **Recessional:**            | 829 - [Let There Be Peace on Earth](https://www.youtube.com/watch?v=rnw-zI0gJI0)  |
++-----------------------------+-----------------------------------------------------------------------------------+
+: {.hover .normal tbl-colwidths="[35, 65]"}
+
+\needspace{3\baselineskip}
+
+
+:::
+
