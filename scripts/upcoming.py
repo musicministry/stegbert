@@ -1,17 +1,16 @@
 # =============================================================================
-# author: mgrossi
-# date:   20 December 2025
+# author:  mgrossi
+# date:    20 December 2025
+# updated: 27 Dec 2026
 #
 # This script creates a Quarto markdown page containing music schedules from
-# the date or feast passed to `start` through the date or feast passed to `end`
-# for the calendar year passed to `year`. The output file name can optionally
-# be set using the `-o, --output` flag and defaults to `upcoming.qmd` if no
-# argument is passed. The music lists to populate the file are taken from `.py`
-# files for each season (e.g., `advent.py`, `christmas.py`) containing 
-# dictionaries (one per liturgy) where the keys specify the hymn in the Mass
-# (e.g., "Professional") and the value is the name of the hymn. Each dictionary
-# should also contain URLs for responsorial psalms and gospel acclamation, the
-# name of the Mass setting to be used, and a list of Mass parts to include.
+# the date or feast passed to `start` through the date or feast passed to
+# `end`. `year` is the liturgical year of `start`, meaning the calendar year in
+# which the liturgical year ends (e.g., Advent 2026 is liturgical year 2027).
+# If the range crosses into a later liturgical year, pass that year to
+# `--end-year` when `end` is a feast name; if `end` is a date, its liturgical
+# year is found automatically. The output file name can optionally be set using
+# the `-o, --outfile` flag and defaults to `upcoming.qmd` if no argument is passed.
 #
 # To execute in terminal:
 # python upcoming.py 2026 'advent01' 'advent04'
@@ -20,11 +19,19 @@
 #
 # python upcoming.py 2026 '2025-11-30' '2025-12-21'
 #
+#     or, for a range that crosses liturgical years:
+#
+# python upcoming.py 2026 'ot32' 'christmas-day' --end-year 2027
+#
+#     or
+#
+# python upcoming.py 2026 '2026-11-08' '2026-12-25'
+#
 # or a combination of date/feast.
 #
-# Feast names are taken from the name of the dictionaries containing the
-# music schedules and must be a name found in the `name` column of the
-# liturgical calendar dataframe.
+# Feast names are taken from the name of the dictionaries containing the music
+# schedules and must be a name found in the `feast` column of the liturgical
+# calendar dataframe.
 #
 # =============================================================================
 # Packages
@@ -33,7 +40,6 @@ from pathlib import Path
 import datetime as dt
 import pandas as pd
 import argparse
-import sys
 import os
 import utils as u
 
@@ -41,16 +47,18 @@ import utils as u
 # Local development
 
 # class Args:
-#     def __init__(self, year, start, end, callout=None):
+#     def __init__(self, year, start, end, callout=None, end_year=None):
 #         self.year = year
 #         self.start = start
 #         self.end = end
+#         self.end_year = end_year
 #         self.callout = callout
 
 # args = Args(
 #     year = 2026,
 #     start = 'holy-trinity',
 #     end = 'ot15',
+#     end_year = 2027,
 # )
 
 # PROJECT_ROOT = Path(os.getcwd())
@@ -65,7 +73,7 @@ def parse_args():
         prog='upcoming',
         usage='%(prog)s [arguments]')
     parser.add_argument(
-        'year', metavar='year', type=int, help='Four-digit year to process'
+        'year', metavar='year', type=int, help='Four-digit liturgical year to process'
         )
     parser.add_argument(
         '--end-year', type=int, default=None,
@@ -81,7 +89,7 @@ def parse_args():
         )
     parser.add_argument(
         '-o', '--outfile', nargs='?', type=str, default='upcoming.qmd',
-        help='Name and directory of csv file to write. Default to "[pwd]/upcoming.qmd"'
+        help='Name and directory of qmd file to write. Default to "[pwd]/upcoming.qmd"'
         )
     parser.add_argument(
         '-c', '--callout', nargs='?', type=str,
@@ -93,14 +101,6 @@ args = parse_args()
 
 # -----------------------------------------------------------------------------
 # Helper functions
-
-def load_calendar(root, year):
-    cycle = u.lit_year(year)
-    folder = Path(root) / f'{year}-{cycle}'
-    cal = pd.read_csv(folder / f'{year}-year{cycle.upper()}-liturgical-calendar.csv',
-                      parse_dates=['date'], index_col='date')
-    cal['lit_year'] = year
-    return cal, folder
 
 def resolve(token, cal, year):
     """Turn a 'YYYY-MM-DD' string or a feast name into a date."""
@@ -135,7 +135,7 @@ def main():
         raise ValueError('The end of the range cannot fall in an earlier liturgical year than the start.')
 
     # One calendar (and one folder) per liturgical year, concatenated
-    loaded = {y: load_calendar(PROJECT_ROOT, y) for y in range(args.year, end_year + 1)}
+    loaded = {y: u.load_calendar(PROJECT_ROOT, y) for y in range(args.year, end_year + 1)}
     cal = pd.concat([c for c, _ in loaded.values()]).sort_index(kind='stable')
     folders = {y: f for y, (_, f) in loaded.items()}
 

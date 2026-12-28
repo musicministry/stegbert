@@ -36,12 +36,19 @@ jobs:
         # uncomment below and fill to pin a version
         # version: 0.9.600
 
+    - name: Determine liturgical year
+      id: litYear
+      working-directory: scripts
+      run: |
+        year=$(python -c "import datetime as dt, utils as u; print(u.lit_cal_year(u.next_sunday(dt.datetime.today())))" 2>/dev/null | tail -n 1)
+        echo "year=$year" >> "$GITHUB_OUTPUT"
+
     - name: Run post.py
       env:
         GITHUB_TOKEN: ${{ secrets.CROSS_REPO_TOKEN }}
         TARGET_REPO: musicministry/song-urls
         OWNER: musicministry
-      run: python scripts/post.py 2027
+      run: python scripts/post.py ${{ steps.litYear.outputs.year }}
 
     - name: Commit file
       run: |

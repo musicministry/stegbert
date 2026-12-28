@@ -102,6 +102,19 @@ def keyify(string: str):
     string = re.sub(r'[^a-zA-Z0-9]', ' ', string).strip().lower()
     return '-'.join(string.split())
 
+def load_calendar(root, year):
+    """Load the liturgical calendar for liturgical year `year`.
+
+    Returns (calendar dataframe tagged with a `lit_year` column, year folder).
+    Raises FileNotFoundError if that year's calendar doesn't exist.
+    """
+    cycle = lit_year(year)
+    folder = Path(root) / f'{year}-{cycle}'
+    cal = pd.read_csv(folder / f'{year}-year{cycle.upper()}-liturgical-calendar.csv',
+                      parse_dates=['date'], index_col='date')
+    cal['lit_year'] = year
+    return cal, folder
+
 def get_url(name, swap=False):
     """Return the video URL for hymn or song `name`. If the `name` has a colon and needs to be swapped, for example, `Gloria: Heritage Mass` needs to become `Heritage Mass: Gloria`, use `swap = True`."""
     # Reverse the name, if needed
@@ -790,10 +803,8 @@ def load_env_file():
 def load_hymn_schedules(file_name, folder=None):
     """Get all hymn list dictionary objects from Python (*.py) `file_name`.
 
-    If `folder` is given, load `<folder>/<file_name>.py` directly from that
-    path. This lets same-named files in different year folders coexist.
-    Without `folder`, fall back to the old behavior: import by name from
-    sys.path.
+    If folder is given, load <folder>/<file_name>.py directly from that path;
+    otherwise import file_name from sys.path.
     """
     if folder is None:
         if file_name in sys.modules:

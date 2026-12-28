@@ -3,7 +3,12 @@ on:
   schedule:
     - cron: '0 20 * * 0' # At 20:00 on Sunday
   workflow_dispatch:  # Adds manual trigger button
-
+    inputs:
+      date:
+        description: 'Run as if today were this date (YYYY-MM-DD). Leave blank for today.'
+        required: false
+        type: string
+            
 jobs:
   quarto-render-and-deploy:
     runs-on: ubuntu-latest
@@ -43,9 +48,8 @@ jobs:
         GITHUB_TOKEN: ${{ secrets.CROSS_REPO_TOKEN }}
         TARGET_REPO: musicministry/song-urls
         OWNER: musicministry
-      run: |
-          year=$(date +%Y)
-          python scripts/post-week.py $year
+        RUN_DATE: ${{ inputs.date }}
+      run: python scripts/post-week.py ${RUN_DATE:+--date "$RUN_DATE"}
 
     - name: Run cantors.py
       id: cantor           # needed to reference outputs below

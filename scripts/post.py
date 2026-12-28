@@ -1,9 +1,10 @@
 # =============================================================================
-# author: mgrossi
-# date:   12 February 2026
+# author:  mgrossi
+# date:    12 February 2026
+# updated: 27 Dec 2026
 #
 # This script creates a Quarto markdown page containing the music lineup for a
-# single liturgy in calendar year `year`. (Note that for Advent and Christmas,
+# single liturgy in liturgical year `year`. (Note that for Advent and Christmas,
 # `year` should be the next calendar year.) A specific date or feast can be
 # processed by passing the date or feast to `-p, --process`; otherwise, the
 # next Sunday following script execution will be processed. The output file
@@ -88,7 +89,7 @@ def parse_args():
         prog='post',
         usage='%(prog)s [arguments]')
     parser.add_argument('year', metavar='year', type=int,
-                        help='Four-digit year to process')
+                        help='Four-digit liturgical year to process')
     parser.add_argument('-p', '--publish', type=str, default='next',
                         help='Date (str: "YYYY-MM-DD") or feast (e.g., "advent01") to publish. Defaults to next Sunday.')
     parser.add_argument('-o', '--outfile', nargs='?', type=str, 
@@ -141,7 +142,7 @@ def main():
         if args.publish == 'next':
             today = dt.datetime.today()
             next_sun = u.next_sunday(from_date=today)
-            publish = str(next_sun)
+            publish = next_sun.strftime('%Y-%m-%d')
             print(f'Publishing next Sunday {u.fmtdate(next_sun)}')
         else:
             publish = args.publish
